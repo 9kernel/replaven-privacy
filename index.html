@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Replaven</title>
+<style>
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; line-height: 1.6; }
+body { max-width: 72rem; margin: auto; padding: 1.5rem; }
+main { max-width: 58rem; }
+a { color: light-dark(#ad3d00, #ff853f); }
+.table { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #888; padding: .6rem; text-align: left; vertical-align: top; }
+blockquote { border-left: .25rem solid #f26a21; margin-left: 0; padding-left: 1rem; }
+</style>
+</head>
+<body><nav><a href="en.html" lang="en">English</a></nav>
+<main><h1>Política de Privacidade — Replaven</h1>
+<p><strong>Versão do documento:</strong> 1.0 <strong>Data de vigência:</strong> a definir na publicação na Google Play</p>
+<blockquote>Esta política descreve o comportamento <strong>efetivamente implementado</strong> no aplicativo. Ela é distribuída dentro do aplicativo (Configurações → Privacidade) e pode ser lida sem conexão com a Internet.</blockquote>
+<h2>Resumo</h2>
+<p>O Replaven funciona offline para registrar e consultar treinos. O aplicativo não possui a permissão de acesso à Internet no Android. Você pode salvar ou restaurar um backup pelo Google Drive usando o seletor de arquivos do sistema.</p>
+<p>Não há cadastro, login, anúncios, análises de uso (*analytics*), relatórios de erro remotos nem rastreamento. <strong>Nenhuma informação sua é coletada.</strong></p>
+<p>Os dados que você registra ficam <strong>somente no seu dispositivo</strong>, sob seu controle, e só saem dele quando <strong>você mesmo</strong> decide exportá-los ou compartilhá-los.</p>
+<h2>1. Dados armazenados no dispositivo</h2>
+<p>O Replaven armazena localmente, no armazenamento privado do aplicativo (que somente o próprio aplicativo consegue ler):</p>
+<div class="table"><table><thead><tr><th>Categoria</th><th>Exemplos</th><th>Obrigatório?</th></tr></thead><tbody>
+<tr><td>Treinos planejados</td><td>Fichas, treinos, exercícios, séries, repetições, descanso, cargas planejadas, observações</td><td>Não</td></tr>
+<tr><td>Histórico de treino</td><td>Sessões realizadas, séries, cargas, repetições, duração, data e horário</td><td>Não</td></tr>
+<tr><td>Exercícios personalizados</td><td>Nome, descrição, grupos musculares, observações e imagem opcional importada por você. A imagem guardada é uma cópia nova, reduzida a no máximo 1280 px no lado maior e sem metadados; a sua foto original não é alterada</td><td>Não</td></tr>
+<tr><td>Favoritos</td><td>Exercícios marcados como favoritos</td><td>Não</td></tr>
+<tr><td>Recordes pessoais</td><td>Calculados a partir do histórico</td><td>Não</td></tr>
+<tr><td>Medidas corporais</td><td>Peso, cintura, braços, coxas etc. — somente se você decidir registrar</td><td>Não</td></tr>
+<tr><td>Lembretes</td><td>Treino associado, dia da semana, horário e estado do lembrete</td><td>Não</td></tr>
+<tr><td>Preferências</td><td>Idioma, tema, unidade de peso, unidade de distância, descanso padrão, sons, vibração, notificações e exibição de estimativas de 1RM</td><td>Não</td></tr>
+</tbody></table></div>
+<p>Nenhum desses dados é exigido para usar o aplicativo. Você pode usar o Replaven sem informar nome, e-mail, telefone, data de nascimento, localização ou qualquer dado pessoal.</p>
+<h2>2. O que não fazemos</h2>
+<ul>
+<li>Não coletamos, vendemos ou alugamos informações pessoais. O aplicativo não as envia automaticamente a terceiros.</li>
+<li>Não usamos anúncios, SDKs publicitários, identificadores de publicidade, cookies, ferramentas de análise de uso, relatórios de falhas remotos ou rastreamento.</li>
+<li>Não acessamos sua localização, seus contatos, suas fotos (além das que você escolher explicitamente para um exercício personalizado ou para ler um QR Code) ou seus arquivos (além dos que você escolher explicitamente para importar).</li>
+<li>Não criamos perfis nem fazemos recomendações baseadas em seus dados. O aplicativo não envia dados automaticamente a serviços de nuvem.</li>
+</ul>
+<h2>3. Quando os dados podem sair do dispositivo</h2>
+<p>Isso acontece <strong>somente por uma ação sua</strong>, usando os mecanismos de compartilhamento e de arquivos do próprio Android. Você sempre vê o que será compartilhado antes de confirmar.</p>
+<div class="table"><table><thead><tr><th>Ação</th><th>O que é incluído</th><th>O que nunca é incluído</th></tr></thead><tbody>
+<tr><td>Compartilhar ficha, treino ou exercício por QR Code, ou salvar a imagem do código</td><td>Nome, observações, exercícios, séries, repetições, descanso, dias da semana e demais itens planejados. Os exercícios personalizados usados entram como texto (nome, descrição, músculos e equipamentos). Cargas planejadas só entram se você marcar a opção &quot;incluir cargas planejadas&quot;; treinos arquivados de uma ficha não entram</td><td>Histórico de treino, medidas corporais, peso corporal, recordes pessoais, cargas usadas em sessões anteriores, imagens de exercícios personalizados, as observações privadas de cada exercício personalizado, preferências, qualquer dado pessoal</td></tr>
+<tr><td>Exportar arquivo <code>.treino</code> (ficha, treino ou exercício)</td><td>Exatamente o mesmo conteúdo do QR Code, em texto legível sem o aplicativo — inclusive a definição, sem imagem, dos exercícios personalizados usados</td><td>O mesmo que nunca entra no QR Code</td></tr>
+<tr><td>Salvar backup .replaven-backup</td><td>Fichas, treinos, histórico, medidas corporais, favoritos, lembretes, exercícios personalizados com suas observações e imagens, e configurações. O arquivo não tem senha nem criptografia própria</td><td>Mídias e vídeos do catálogo</td></tr>
+<tr><td>Exportar dados em JSON ou CSV</td><td>Os mesmos dados pessoais. O JSON inclui imagens em Base64 e o ZIP de CSV inclui as imagens separadamente. Os arquivos de exportação não são criptografados</td><td>Mídias e vídeos do catálogo</td></tr>
+<tr><td>Exportar histórico em JSON</td><td>O histórico de treinos exportado</td><td>—</td></tr>
+</tbody></table></div>
+<p>Para salvar no Google Drive, escolha o Drive, a conta e a pasta no seletor do Android. O aplicativo Google Drive gerencia a conta e o envio. O Replaven não recebe suas credenciais Google e não faz backup automático. Você também pode escolher outro destino disponível no seletor. O arquivo de backup não é criptografado pelo Replaven e pode ser lido por quem o obtiver. Uma vez salvo ou enviado, o arquivo passa a ser regido pelos termos e pela política do serviço que você escolheu. Para entregar uma imagem ou um arquivo a outro aplicativo, o Replaven guarda uma cópia temporária no cache privado dele; essa cópia é apagada na próxima vez que você compartilhar algo, ou pelo próprio sistema.</p>
+<p><strong>Importar</strong> é o caminho inverso — por QR Code lido pela câmera, por uma imagem ou por um arquivo <code>.treino</code>. Você confere o que chegou (nome, treinos, exercícios, séries e o que será criado) e só então confirma. O que entra é uma cópia independente: nada do que já está no aplicativo é sobrescrito, e um exercício do catálogo que o seu aplicativo não conhece faz a importação ser recusada, nunca substituída. Quando outro aplicativo entrega um arquivo <code>.treino</code> ao Replaven (&quot;abrir com&quot;), somente esse arquivo é lido.</p>
+<h2>4. Permissões do sistema</h2>
+<div class="table"><table><thead><tr><th>Permissão</th><th>Finalidade</th><th>Quando é solicitada</th></tr></thead><tbody>
+<tr><td>Câmera (<code>CAMERA</code>)</td><td>Ler QR Codes de treinos compartilhados por outros usuários. A imagem da câmera é analisada na hora e <strong>não é salva nem enviada</strong></td><td>Somente quando você abre a leitura por câmera. Você pode importar por imagem da galeria sem conceder essa permissão</td></tr>
+<tr><td>Notificações (<code>POST_NOTIFICATIONS</code>)</td><td>Avisar, se você quiser, o fim do intervalo de descanso e lembretes de treino que você criar</td><td>Somente quando você ativa notificações</td></tr>
+<tr><td>Vibração (<code>VIBRATE</code>)</td><td>Vibrar ao fim do descanso, se você ativar</td><td>Nunca é exibida: é uma permissão normal do sistema</td></tr>
+</tbody></table></div>
+<p><strong>Não solicitamos</strong> permissão de Internet, armazenamento amplo, localização, contatos, microfone, telefone ou identificador de publicidade.</p>
+<p>O aplicativo declara ainda <strong>uma permissão interna, criada por ele mesmo e protegida por assinatura</strong> (adicionada pela biblioteca de interface AndroidX para receptores de transmissão que só ele enxerga). Ela não dá acesso a nenhum recurso do aparelho nem a dado algum, não é exibida ao usuário e não pode ser concedida a outro aplicativo.</p>
+<h2>5. Backup automático do Android</h2>
+<p>O aplicativo é configurado para <strong>não participar</strong> do backup automático do sistema Android (que enviaria cópias dos dados ao Google Drive). Seus dados não saem do dispositivo por esse mecanismo.</p>
+<h2>6. Segurança</h2>
+<ul>
+<li>Os dados ficam no armazenamento privado do aplicativo, protegido pelo isolamento de aplicativos do Android.</li>
+<li>Conteúdo importado (QR Codes, imagens, arquivos de treino e backups) é tratado como dado não confiável: o tamanho é limitado antes e depois da descompressão, o formato e todos os valores são verificados, nada é gravado antes da sua confirmação, e ele nunca executa código, abre links ou acessa outros arquivos.</li>
+</ul>
+<h2>7. Retenção e exclusão dos dados</h2>
+<ul>
+<li>Você pode apagar registros individuais ou limpar os dados pessoais em Configurações → Dados e backups após confirmação. O catálogo e as configurações permanecem. A restauração pode substituir dados pessoais após confirmação ou mesclar registros compatíveis. Um diário temporário privado pode conter dados pessoais até a restauração terminar.</li>
+<li>Desinstalar o aplicativo remove os dados armazenados localmente.</li>
+<li><strong>Importante:</strong> por funcionar sem servidores, o Replaven não guarda cópia dos seus dados. Desinstalar o aplicativo ou perder/quebrar o dispositivo causa a perda dos dados que você não tiver exportado.</li>
+<li>Arquivos que você exportou ou compartilhou permanecem onde você os salvou e não podem ser apagados por nós.</li>
+</ul>
+<h2>8. Crianças e adolescentes</h2>
+<p>O aplicativo é destinado ao público geral. Como não coletamos dados de nenhum usuário, não coletamos dados de crianças ou adolescentes.</p>
+<h2>9. Links para sites de terceiros</h2>
+<p>A tela de créditos e licenças do catálogo pode abrir, <strong>somente quando você toca</strong>, páginas externas (por exemplo, o texto de uma licença Creative Commons ou a página do autor de uma imagem). Essas páginas pertencem a terceiros e possuem políticas de privacidade próprias.</p>
+<h2>10. Aviso sobre saúde</h2>
+<p>O Replaven é uma ferramenta de organização pessoal de treino. Ele <strong>não é um dispositivo médico</strong>, não faz diagnósticos, não gera classificações clínicas e <strong>não substitui a orientação de profissionais de educação física ou de saúde</strong>. Estatísticas e estimativas apresentadas pelo aplicativo são calculadas apenas a partir dos registros que você fizer.</p>
+<h2>11. Alterações nesta política</h2>
+<p>Esta política é versionada junto com o aplicativo. O aplicativo não possui acesso à Internet; por isso a versão vigente é a que acompanha a versão instalada, disponível em <strong>Configurações → Privacidade → Política de privacidade</strong>. Mudanças relevantes são descritas nas notas de versão.</p>
+<h2>12. Contato</h2>
+<p><a href="mailto:ag7060714@gmail.com">ag7060714@gmail.com</a></p></main></body></html>
